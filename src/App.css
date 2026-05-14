@@ -1,9 +1,9 @@
-/* General Headings */
+
 h1 {
   color: black;
 }
 
-/* Header + Nav */
+
 header {
   background: #fff;
   border-bottom: 1px solid #eee;
@@ -40,7 +40,7 @@ nav button:hover {
   background: #00a678;
 }
 
-/* Footer */
+
 footer {
   background: #1a1a1a; 
   color: #fff;
@@ -85,7 +85,7 @@ footer input {
   color: #000;        
 }
 
-/* General Section */
+
 section p {
   color: #555;
   margin: 10px 0;
@@ -99,8 +99,6 @@ section button {
   border-radius: 4px;
   cursor: pointer;
 }
-
-/* Banner Section */
 .c1 {
   display: flex;
   justify-content: space-between; 
@@ -120,7 +118,6 @@ section button {
   height: auto;
 }
 
-/* Clients Section */
 .imu {
   text-align: center;
 }
@@ -140,7 +137,7 @@ section button {
   border-radius: 6px;
 }
 
-/* Community Section */
+
 .cd {
   text-align: center;
   background-color: rgb(249, 242, 234);
@@ -194,16 +191,12 @@ section button {
 }
 
 /*community*/
-
-/* Cards Container */
 .box {
   display: flex;
   justify-content: center;
   gap: 15px;
   flex-wrap: nowrap;
 }
-
-/* Cards */
 .box > div {
   width: 220px;
   border: 1px solid #ccc;
